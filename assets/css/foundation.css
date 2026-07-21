@@ -1,0 +1,594 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --dk-dark:#101828;
+    --dk-gold:#d4a017;
+    --dk-blue:#1f6feb;
+    --dk-white:#ffffff;
+    --dk-bg:#f5f7fa;
+    --radius:18px;
+    --transition:.35s ease;
+    --max-width:1280px;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background: var(--dk-bg);
+    color: var(--dk-dark);
+    font-family: "sego UI",sans-serif;
+    overflow-x: hidden;
+}
+
+.commandDeck{
+    width: 100%;
+    max-width: 1280px;
+    margin: 30px auto;
+    padding: 18px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffffcc;
+    backdrop-filter: blur(16px);
+    border-radius: 24px;
+    box-shadow: 0 12px 35px rgba(0,0,0,.08);
+}
+
+.brandZone{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.brandMark{
+    width: 58px;
+    height: 58px;
+    border-radius: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: 700;
+    background: var(--dk-gold);
+    color: #fff;
+}
+
+.brandText h1{
+     font-size: 22px;
+}
+
+.brandText span{
+    font-size: 13px;
+    opacity: .7;
+}
+
+.navOrbit{
+    display: flex;
+    gap: 30px;
+}
+
+.navOrbit a{
+    text-decoration: none;
+    color: var(--dk-dark);
+    font-weight: 600;
+    transition: .3s;
+}
+
+.navOrbit a:hover{
+    color: var(--dk-gold);
+}
+
+.quoteButton{
+    border: none;
+    cursor: pointer;
+    padding: 14px 26px;
+    border-radius: 50px;
+    background: var(--dk-gold);
+    color: #fff;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.quoteButton:hover{
+    transform: translateY(-3px);
+}
+
+.launchPad{
+    min-height: 90vh;
+    margin: 30px auto;
+    max-width: 1280px;
+    border-radius: 30px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    padding: 80px;
+    background: linear-gradient(rgba(16,24,40,.72),rgba(16,24,40,.72)),url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.heroContent{
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+}
+
+.heroTag{
+    color: #F4B400;
+    letter-spacing: 3px;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.heroContent h1{
+    color: white;
+    font-size: 64px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.heroText{
+    color: #d7d7d7;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.heroButtons{
+    display: flex;
+    gap: 20px;
+}
+
+
+.primaryBtn,
+.secondaryBtn{
+    text-decoration: none;
+    padding: 16px 34px;
+    border-radius: 50px;
+    font-weight: 700;
+    transition: .35s;
+}
+
+.primaryBtn{
+    background: #F4B400;
+    color: #101828;
+}
+
+.secondaryBtn{
+    border: 2px solid white;
+    color: white;
+}
+
+.primaryBtn:hover{
+    transform: translateY(-5px);
+} 
+
+.secondaryBtn:hover{
+    background: white;
+    color: #101828;
+}
+
+.growthPlus{
+    max-width: 1280px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+}
+
+.statCard{
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 35px;
+    text-align: center;
+    box-shadow: 0 12p 25px rgba(0,0,0,.08);
+    transition: .35s;
+}
+
+.statCard:hover{
+    transform: translateY(-10px);
+}
+
+.statCard h2{
+    font-size: 48px;
+    color: var(--dk-gold);
+}
+
+.statCard p{
+    margin-top: 12px;
+    color: #666;
+    font-size: 17px;
+}
+
+.materialZone{
+    max-width: 1280px;
+    margin: 80px auto;
+    padding: 20px;
+}
+
+.materialGrid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+}
+
+.materialCard{
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px 
+    rgba(0,0,0,.08);
+    transition: .35s;
+}
+
+.materialCard:hover{
+    transform: translateY(-10px);
+}
+
+.materialCard img{
+    width:100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.materialCard h3{
+    margin: 20px;
+}
+
+.materialCard p{
+    margin: 0 20px 20px;
+    color: #666;
+}
+
+.materialCard button{
+    margin: 20px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 40px;
+    background: var(--dk-gold);
+    color: white;
+    cursor: pointer;
+}
+
+.serviceCard{
+    position: relative;
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 40px 30px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 
+    transform .45s ease,
+    box-shadow .45s ease;
+    box-shadow: 0 12px 30px rgba(0,0,0,.08);
+}
+
+.serviceCard:hover{
+    transform: translateY(-15px) rotateX('6deg');
+    box-shadow: 0 25px 60px rgba(212,160,23,.35);
+}
+
+.seviceCard::before{
+    content:"";
+    position: absolute;
+    inset: 0;
+    border-radius: 24px;
+    padding: 2px;
+    background: linear-gradient(135deg,transparent,#d4a017,transparent);
+    opacity: 0;
+    transition: .4s;
+}
+
+.serviceCard:hover::before{
+    opacity: 1;
+}
+
+.serviceIcon{
+    font-size: 52px;
+    transition: .4s;
+}
+
+.serviceCard:hover 
+.seviceIcon{
+    transform: scale(1.2) rotate(-8deg);
+}
+
+.serviceCard h3{
+    transition: .35s;
+}
+
+.serviceCard:hover h3{
+    color: var(--dk-gold);
+}
+
+.lightSpot{
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background: rgba(212,160,23,.18);
+    filter: blur(35px);
+    pointer-events: none;
+    left: -200px;
+    top: -200px;
+    transition: .08s;
+}
+
+.projectZone{
+    max-width: 1280px;
+    margin: 100px auto;
+    padding: 20px;
+}
+
+.projectGrid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+}
+
+.projectCard{
+    background: #fff;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0,0,0,.08);
+    transition: .3s ease;
+}
+
+.projectCard:hover{
+    transform: translateY(-12px);
+    box-shadow: 0 25px 50px 
+    rgba(212,160,23,.30);
+}
+
+.projectCard img{
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.projectCard:hover img{
+    transform: scale(1.08);
+}
+
+.projectInfo{
+    padding: 25px;
+}
+
+.projectInfo h3{
+    margin-bottom: 12px;
+}
+
+.projectInfo p{
+    color: #666;
+    margin-bottom: 18px;
+}
+
+.projectInfo a{
+    text-decoration: none;
+    color: var(--dk-gold);
+    font-weight: 700;
+}
+
+.whyChoose{
+    max-width: 1280px;
+    margin: 100px auto;
+    padding: 20px;
+}
+
+.chooseGrid{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+}
+
+.chooseCard{
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 35px;
+    text-align: center;
+    transition: .4s;
+    box-shadow:0 12px 30px
+    rgba(0,0,0,.08) ;
+}
+
+.chooseCard:hover{
+    transform: translateY(-12px);
+    box-shadow: 0 25px 50px
+    rgba(212,160,23,.30);
+}
+
+.chooseIcon{
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.chooseCard h3{
+    margin-bottom: 15px;
+}
+
+.chooseCard p{
+    color: #666;
+    line-height: 1.7;
+}
+
+.testimonialZone{
+    max-width: 1100px;
+    margin: 100px auto;
+    text-align: center;
+}
+
+.testimonialSlider{
+    position: relative;
+}
+
+.testimonialCard{
+    display: none;
+    background: #fff;
+    border-radius: 24px;
+    padding: 50px;
+    box-shadow: 0 15px 35px
+    rgba(0,0,0,.08);
+    transition: .5s;
+}
+
+.testimonialCard.active{
+    display: block;
+}
+.stars{
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.testimonialCard p{
+    font-size: 18px;
+    line-height: 1.8;
+    color: #555;
+}
+
+.testimonialCard h3{
+    margin-top: 25px;
+    color: var(--dk-gold);
+}
+
+.costCalculator{
+    max-width: 900px;
+    margin: 100px auto;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 30px;
+    box-shadow: 0 15px 35px
+    rgba(0,0,0,.08);
+}
+
+.calculatorBox{
+    display: flex;
+    flex-direction:column;
+    gap: 20px;
+}
+
+.calculatorBox input,
+.calculatorBox select{
+    padding: 18px;
+    border-radius: 14px;
+    border: 1px solid #ddd;
+    font-size: 17px;
+}
+
+.calculatorBox button{
+    padding: 18px;
+    border: none;
+    border-radius: 16px;
+    background: var(--dk-gold);
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+#result{
+    text-align: center;
+    margin-top: 20px;
+    color: var(--dk-gold);
+}
+
+.siteVisit{
+    max-width: 900px;
+    margin: 100px auto;
+    padding: 40px;
+    background: #fff;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px
+    rgba(0,0,0,.08);
+}
+
+.visitForm{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.visitForm input,
+.visitForm textarea{
+    padding: 16px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    font-size: 16px;
+}
+
+.visitForm textarea{
+    min-height: 140px;
+    resize: vertical;
+}
+
+.visitForm button{
+    padding: 18px;
+    border: none;
+    border-radius: 12px;
+    background: var(--dk-gold);
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.visitForm button:hover{
+    transform: translateY(-3px);
+}
+
+.dkAssistant{
+    position: fixed;
+    bottom: 30px;
+    left: 30px;
+    z-index: 9999;
+}
+
+#assistantBtn{
+    width: 65px;
+    height: 65px;
+    border: none;
+    border-radius: 50%;
+    background: #d4af37;
+    color: #ffd;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.assistantBox{
+    display: none;
+    width: 320px;
+    background: #fff;
+    border-radius: 18px;
+    padding: 20px;
+    margin-top: 10px;
+    box-shadow: o 15px 35px
+    rgba(0,0,0,.15);
+}
+
+.assistantMessages{
+    height: 220px;
+    overflow-y: auto;
+    margin-bottom: 15px;
+}
+
+#assistantInput{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+}
+
+#sendBtn{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #d4af37;
+    color: #fff;
+    border-radius: 10px;
+    cursor: pointer;
+}
